@@ -1,0 +1,71 @@
+{
+  "logreg_val_acc": 0.8436,
+  "logreg_test_acc": 0.8337,
+  "logreg_train_seconds": 6.5,
+  "cnn_params": 121930,
+  "cnn_train_minutes_cpu": 47.0,
+  "cnn_history": [
+    {
+      "epoch": 1,
+      "val_acc": 0.7814,
+      "minutes": 1.87
+    },
+    {
+      "epoch": 2,
+      "val_acc": 0.8528,
+      "minutes": 5.75
+    },
+    {
+      "epoch": 3,
+      "val_acc": 0.846,
+      "minutes": 11.28
+    },
+    {
+      "epoch": 4,
+      "val_acc": 0.8842,
+      "minutes": 17.67
+    },
+    {
+      "epoch": 5,
+      "val_acc": 0.902,
+      "minutes": 26.28
+    },
+    {
+      "epoch": 6,
+      "val_acc": 0.903,
+      "minutes": 29.37
+    },
+    {
+      "epoch": 7,
+      "val_acc": 0.8992,
+      "minutes": 34.14
+    },
+    {
+      "epoch": 8,
+      "val_acc": 0.9108,
+      "minutes": 38.63
+    },
+    {
+      "epoch": 9,
+      "val_acc": 0.9206,
+      "minutes": 40.76
+    },
+    {
+      "epoch": 10,
+      "val_acc": 0.934,
+      "minutes": 42.91
+    },
+    {
+      "epoch": 11,
+      "val_acc": 0.9332,
+      "minutes": 45.1
+    },
+    {
+      "epoch": 12,
+      "val_acc": 0.9346,
+      "minutes": 47.03
+    }
+  ],
+  "cnn_val_acc": 0.9346,
+  "cnn_test_acc": 0.9248
+}

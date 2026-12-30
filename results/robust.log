@@ -1,0 +1,51 @@
+{'epoch': 1, 'val_acc_clean': 0.919}
+{'epoch': 2, 'val_acc_clean': 0.9226}
+{'epoch': 3, 'val_acc_clean': 0.929}
+{'epoch': 4, 'val_acc_clean': 0.9328}
+{'epoch': 5, 'val_acc_clean': 0.9334}
+/home/claude/eng/edge-vision-quantization/src/robust_finetune.py:74: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, 1, 28, 28), fp32, input_names=["image"], output_names=["logits"],
+{
+  "finetune_epochs": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "val_acc_clean": 0.919
+    },
+    {
+      "epoch": 2,
+      "val_acc_clean": 0.9226
+    },
+    {
+      "epoch": 3,
+      "val_acc_clean": 0.929
+    },
+    {
+      "epoch": 4,
+      "val_acc_clean": 0.9328
+    },
+    {
+      "epoch": 5,
+      "val_acc_clean": 0.9334
+    }
+  ],
+  "baseline_int8_acc_same_corruptions": {
+    "clean": 0.9243,
+    "gaussian_noise_0.1": 0.5731,
+    "gaussian_noise_0.2": 0.2002,
+    "blur_3x3": 0.7922,
+    "darker_30pct": 0.9002
+  },
+  "robust_int8_acc": {
+    "clean": 0.9229,
+    "gaussian_noise_0.1": 0.8813,
+    "gaussian_noise_0.2": 0.8307,
+    "blur_3x3": 0.8991,
+    "darker_30pct": 0.9204
+  },
+  "robust_int8_kb": 134.4,
+  "robust_int8_latency_1core": {
+    "p50_ms": 0.16,
+    "p95_ms": 0.24
+  }
+}

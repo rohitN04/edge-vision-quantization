@@ -1,0 +1,46 @@
+{
+  "test_images": 10000,
+  "fp32_acc": 0.9248,
+  "int8_acc": 0.9243,
+  "fp32_int8_agreement": 0.9964,
+  "fp32_kb": 476.4,
+  "int8_kb": 134.4,
+  "fp32_latency_1core": {
+    "p50_ms": 0.352,
+    "p95_ms": 0.499
+  },
+  "int8_latency_1core": {
+    "p50_ms": 0.16,
+    "p95_ms": 0.24
+  },
+  "fp32_ece": 0.039780814294517026,
+  "fp32_throughput_img_per_s_1core": 2654,
+  "int8_throughput_img_per_s_1core": 6247,
+  "int8_per_class_acc": {
+    "Shirt": 0.763,
+    "T-shirt/top": 0.881,
+    "Coat": 0.902,
+    "Pullover": 0.908,
+    "Dress": 0.914,
+    "Ankle boot": 0.96,
+    "Sandal": 0.97,
+    "Sneaker": 0.975,
+    "Trouser": 0.98,
+    "Bag": 0.99
+  },
+  "int8_errors": 757,
+  "int8_top_confusions": {
+    "Shirt -> T-shirt/top": 103,
+    "T-shirt/top -> Shirt": 79,
+    "Shirt -> Coat": 63,
+    "Coat -> Shirt": 42,
+    "Shirt -> Pullover": 42
+  },
+  "errors_within_upper_body_garments_share": 0.6142668428005285,
+  "int8_acc_under_corruption": {
+    "gaussian_noise_0.1": 0.5705,
+    "gaussian_noise_0.2": 0.2031,
+    "blur_3x3": 0.7922,
+    "darker_30pct": 0.9002
+  }
+}

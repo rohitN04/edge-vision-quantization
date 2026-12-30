@@ -1,0 +1,44 @@
+{
+  "finetune_epochs": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "val_acc_clean": 0.919
+    },
+    {
+      "epoch": 2,
+      "val_acc_clean": 0.9226
+    },
+    {
+      "epoch": 3,
+      "val_acc_clean": 0.929
+    },
+    {
+      "epoch": 4,
+      "val_acc_clean": 0.9328
+    },
+    {
+      "epoch": 5,
+      "val_acc_clean": 0.9334
+    }
+  ],
+  "baseline_int8_acc_same_corruptions": {
+    "clean": 0.9243,
+    "gaussian_noise_0.1": 0.5731,
+    "gaussian_noise_0.2": 0.2002,
+    "blur_3x3": 0.7922,
+    "darker_30pct": 0.9002
+  },
+  "robust_int8_acc": {
+    "clean": 0.9229,
+    "gaussian_noise_0.1": 0.8813,
+    "gaussian_noise_0.2": 0.8307,
+    "blur_3x3": 0.8991,
+    "darker_30pct": 0.9204
+  },
+  "robust_int8_kb": 134.4,
+  "robust_int8_latency_1core": {
+    "p50_ms": 0.16,
+    "p95_ms": 0.24
+  }
+}
